@@ -1,0 +1,6 @@
+{
+  "name": "PayTara",
+  "description": "Secure, lightweight offline digital wallet for small-value peer-to-peer payments under NPR 10,000, linked directly to eSewa and major Nepali mobile banking systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
